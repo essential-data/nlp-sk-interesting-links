@@ -125,6 +125,7 @@ Feel free to add more interesting links via pull request.
 - https://github.com/michmech/lemmatization-lists/
 - http://nlp.kiv.zcu.cz/projects/hps
 - http://try.ui.sav.sk/lemmatag/
+- https://roboit.sk/lals.html (LALS, a commercial HTTP API for Slovak lemmatization)
 
 ### Wordlists / Dictionaries
 - http://sk-spell.sk.cx/
